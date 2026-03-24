@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>神秘運勢占卜</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="今天運氣如何？點擊魔法水晶球，馬上抽出專屬於你的今日運勢！包含工作、學業、愛情、金錢全方位解析。">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔮 神秘運勢占卜 🌟</h1>
+            <p>點擊下方的魔法水晶球，揭曉你今日的專屬運勢！</p>
+        </header>
+
+        <main>
+            <!-- 占卜區 -->
+            <div id="draw-section" class="active">
+                <div class="crystal-ball" id="draw-btn" role="button" tabindex="0" aria-label="點擊占卜">
+                    <div class="glow"></div>
+                    <span>點擊占卜</span>
+                </div>
+            </div>
+
+            <!-- 結果區 -->
+            <div id="result-section" class="hidden">
+                <div class="result-card">
+                    <h2 id="result-title">運勢標題</h2>
+                    <p id="result-desc" class="desc">簡短說明</p>
+                    
+                    <div class="details">
+                        <div class="detail-item">
+                            <span class="icon">💼</span>
+                            <strong>工作：</strong>
+                            <span id="result-work"></span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="icon">📚</span>
+                            <strong>學業：</strong>
+                            <span id="result-study"></span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="icon">❤️</span>
+                            <strong>愛情：</strong>
+                            <span id="result-love"></span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="icon">💰</span>
+                            <strong>金錢：</strong>
+                            <span id="result-money"></span>
+                        </div>
+                    </div>
+
+                    <p id="result-quote" class="quote">結語</p>
+                </div>
+                <button id="redraw-btn" class="btn">✨ 再占卜一次 ✨</button>
+            </div>
+        </main>
+        
+        <footer>
+            <p>僅供娛樂，祝你天天開心！</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
